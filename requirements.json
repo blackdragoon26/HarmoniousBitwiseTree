@@ -1,0 +1,7 @@
+{
+  "time": 2.0,
+  "space": 256,
+  "difficulty_classification": "Codeforces Div. 1 A / Div. 2 C",
+  "algorithmic_tags": ["divide and conquer", "bitmasks", "trees", "dp", "math"],
+  "search_proof_validation": true
+}
